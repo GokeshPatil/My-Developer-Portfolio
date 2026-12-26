@@ -1,0 +1,26 @@
+:root{--bg:#f4f6f3;--card:#fff;--ink:#15201c;--mute:#55655e;--line:#d5ddd8;--acc:#0b7a5a;--on:#fff}
+@media(prefers-color-scheme:dark){:root{--bg:#0e1513;--card:#151f1c;--ink:#e6efea;--mute:#98aca3;--line:#263631;--acc:#4fd1a5;--on:#06231a}}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:17px/1.6 "Space Grotesk",system-ui,sans-serif}
+.w{max-width:900px;margin:auto;padding:0 22px}a{color:var(--acc)}
+h2{font-size:1.6rem;margin-bottom:22px}section{padding:52px 0;border-top:1px solid var(--line)}
+.mono{font-family:"JetBrains Mono",monospace;font-size:.84rem}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+nav.w{display:flex;flex-wrap:wrap;gap:8px 22px;justify-content:space-between;padding-top:20px;padding-bottom:20px}
+nav a{text-decoration:none;color:var(--mute)}nav b{color:var(--ink)}nav div{display:flex;gap:18px}
+.hero{padding-top:56px;padding-bottom:64px}
+h1{font-size:clamp(2.8rem,10vw,5.4rem);line-height:1;letter-spacing:-.03em;margin:8px 0 18px}
+.lead{max-width:34em;color:var(--mute);font-size:1.15rem}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-block;padding:11px 20px;border-radius:8px;border:1px solid var(--acc);text-decoration:none;font:500 1rem "Space Grotesk",sans-serif;background:none;color:var(--acc);cursor:pointer}
+.btn.p{background:var(--acc);color:var(--on)}
+.proj{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:20px;overflow:hidden}
+.bar{display:flex;justify-content:space-between;padding:10px 22px;border-bottom:1px solid var(--line);color:var(--mute)}
+.body{padding:22px}.body h3{font-size:1.35rem}.body ul{padding-left:20px;margin:12px 0 16px;color:var(--mute)}
+.body .tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin-bottom:14px}
+.tags li{border:1px solid var(--line);border-radius:6px;padding:2px 9px}
+.tbl{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line)}
+.tbl th,.tbl td{text-align:left;vertical-align:top;padding:12px 16px;border-bottom:1px solid var(--line)}
+.tbl th{width:34%;font-weight:500;color:var(--acc)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:32px}
+.cols h3{font-size:1.05rem;margin-bottom:8px}.cols ul{padding-left:20px;color:var(--mute)}.cols p{color:var(--mute);margin-bottom:14px}
